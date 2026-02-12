@@ -1,0 +1,52 @@
+/* Logo */
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.navbar-brand span{
+  font-size: 1.1rem;
+  color: #1b553f;
+}
+.titulo-servicios{
+    color: #1b553f;
+}
+.footer{
+    background-color: #1b553f;
+}
+.nav-link {
+  font-weight: 500;
+}
+.bg-index{
+    background-color: #93c7b3;
+
+}
+.btn-index{
+    background-color: #1b553f;
+    color: #ffffff;
+}
+.card {
+  border-radius: 12px;
+}
+
+.card h5 {
+  color: #2c3e50;
+}
+
+.card ul li {
+  margin-bottom: 4px;
+}
+
+.nav-link:hover {
+  color: #1b553f;
+}
+
+/* Footer */
+footer h5 {
+  color: #ffffff;
+}
+
+footer p {
+  margin-bottom: 0.25rem;
+}
